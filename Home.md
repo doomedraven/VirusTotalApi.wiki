@@ -16,11 +16,11 @@ from vt import vt
 # this will be useful to not put vt apikey in script
 # in case if it not any of this 2, then provide name of conf as value
 # it must be on user home directory
-apikey, api_type, intelligence, engines = vt.read_conf() 
+vt_config = vt.read_conf() 
  
 vt = vt.vtAPI('vt_apikey_here')
 or 
-vt = vt.vtAPI(apikey) # if you use vt.read_conf()
+vt = vt.vtAPI(vt_config.get('apikey')) # if you use vt.read_conf()
 
 ```
 
