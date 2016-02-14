@@ -67,6 +67,10 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
       * compressedview
       * submission_names
       * detailed_email_parents
+      * traffic_inspection
+      * snort
+      * suricata
+      * wireshark_info
   *  search_intelligence, can be passed as keywords too
       * hashes
 
@@ -128,4 +132,3 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
   
 * download
   * Only return_raw, gives you posibility to get content of sample and save where you want :)
-
