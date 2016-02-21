@@ -71,6 +71,8 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
       * snort
       * suricata
       * wireshark_info
+      * rombioscheck_info
+      * rombios_generator_info
   *  search_intelligence, can be passed as keywords too
       * hashes
 
@@ -79,24 +81,24 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
   
 * getDomain
     * categories
-    * trendmicro
-    * websense_threatseeker
-    * bitdefender
-    * drweb_cat
-    * alexa_domain_info
-    * alexa_cat
-    * alexa_rank
-    * opera_info
-    * wot_domain_info
-    * webutation_domain
+    * TrendMicro category
+    * Websense ThreatSeeker category
+    * BitDefender category
+    * Dr.Web category
+    * Alexa domain info
+    * Alexa category
+    * Alexa rank
+    * Opera domain info
+    * WOT domain info
+    * Webutation domain info
     * whois
     * whois_timestamp
     * pcaps
-    * passive_dns
+    * resolutions
     * subdomains
     * domain_siblings
     * detected_urls
-    * hashes #is alias, will return all this data below, but they can be used separated if you want some specific part only
+    * hashes # is alias, will return all this data below, but they can be used separated if you want some specific part only
         * detected_downloaded_samples
         * undetected_downloaded_samples
         * detected_communicated
@@ -109,7 +111,7 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
     * asn
     * as_owner
     * country
-    * passive_dns
+    * resolutions
     * detected_downloaded_samples
     * undetected_downloaded_samples
     * detected_communicated
