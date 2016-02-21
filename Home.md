@@ -73,6 +73,7 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
       * wireshark_info
       * rombioscheck_info
       * rombios_generator_info
+      * androidguard_info
   *  search_intelligence, can be passed as keywords too
       * hashes
 
