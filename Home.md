@@ -65,7 +65,6 @@ vt.getReport(*['detailed_email_parents], **{'return_json':True, 'value':['query_
   *  if search
       * ITW_urls
       * compressedview
-      * submission_names
       * detailed_email_parents
       * traffic_inspection
       * snort
