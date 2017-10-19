@@ -31,7 +31,7 @@ vt.getReport(**{
   'hashes':True, 
   'return_json':True, 
   'value':['query_here']
-}
+})
 
 ```
 
